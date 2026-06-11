@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI HR Recruitment Assistant</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🤖 AI HR Recruitment Assistant</h1>
+<p class="subtitle">
+Smart Candidate Screening System
+</p>
+
+<div class="card">
+
+<input
+type="text"
+id="name"
+placeholder="Candidate Name">
+
+<textarea
+id="skills"
+placeholder="Skills (HTML, CSS, JavaScript...)">
+</textarea>
+
+<input
+type="text"
+id="experience"
+placeholder="Experience (Fresher / 1 Year etc)">
+
+<div class="buttons">
+
+<button onclick="analyzeCandidate()">
+Analyze Candidate
+</button>
+
+<button onclick="generateQuestions()">
+Generate Questions
+</button>
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h2>AI Results</h2>
+
+<div id="output">
+
+Waiting for analysis...
+
+</div>
+
+</div>
+
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
